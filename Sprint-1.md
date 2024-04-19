@@ -10,3 +10,6 @@ Erreichbarkeit/ Arbeitstag:
 [Formeln herausfinden](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/issues/12)
 
 [Mittelwert berechnen](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/issues/11)
+
+
+Nächstes Meeting ist am Donnerstag den 25.04
