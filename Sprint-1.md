@@ -1,3 +1,3 @@
 Erreichbarkeit/ Arbeitstag:
 - Jacky : 24.04
-- Abdullah : 
+- Abdullah : 19/20 KW 
