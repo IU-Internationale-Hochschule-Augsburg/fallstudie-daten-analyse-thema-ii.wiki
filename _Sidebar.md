@@ -1,5 +1,5 @@
 **Wiki**
-* [Berechnung] (https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/wiki/Quellen-zur-Berechnungen)
+* [Berechnung](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/wiki/Quellen-zur-Berechnungen)
 **Sprints, Reviews & Retrospective**
-* [Sprint 1] (https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/wiki/Sprint-1)
+* [Sprint 1](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/wiki/Sprint-1)
 **Quellen**
