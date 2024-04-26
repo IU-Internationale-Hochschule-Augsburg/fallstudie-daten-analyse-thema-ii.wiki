@@ -1,5 +1,5 @@
 1. Stakeholder:
-Teammitglieder (Entwickler, Datenanalysten)
+# Teammitglieder (Entwickler, Datenanalysten)
 Projektleiter
 Kunden (Unternehmen, Organisationen, die die Umfragen durchführen)
 Endbenutzer (Personen, die die Analyseergebnisse verwenden)
