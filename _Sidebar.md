@@ -1,6 +1,7 @@
 **Wiki**
 * [Berechnung](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/wiki/Quellen-zur-Berechnungen)
 * [Stakeholder-Analyse](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/wiki/Stakeholder%E2%80%90Analyse)
+* [User Stories](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/wiki/_new)
 
 **Sprints, Reviews & Retrospective**
 * [Sprint 1](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/wiki/Sprint-1)
