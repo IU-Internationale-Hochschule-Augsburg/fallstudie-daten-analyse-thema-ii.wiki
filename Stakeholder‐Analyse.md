@@ -24,3 +24,6 @@
 * Aktive Einbindung der Kunden und Endbenutzer durch regelmäßige Präsentationen und Feedbackrunden.
 * Kommunikation mit externen Partnern über spezifische Anforderungen und Integrationen.
 * Einhaltung von Datenschutzbestimmungen und regelmäßige Berichterstattung an Regulierungsbehörden über Datenschutzmaßnahmen und -richtlinien.
+
+Quellen:
+https://www.orghandbuch.de/Webs/OHB/DE/OrganisationshandbuchNEU/4_MethodenUndTechniken/Methoden_A_bis_Z/Stakeholderanalyse/Stakeholderanalyse_node.html#:~:text=Die%20Stakeholderanalyse%20gehört%20zu%20den,einzelnen%20Stakeholder%20auf%20das%20Projekt%3F
