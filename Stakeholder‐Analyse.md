@@ -1,10 +1,10 @@
 1. Stakeholder:
-Teammitglieder (Entwickler, Datenanalysten)
-Projektleiter
-Kunden (Unternehmen, Organisationen, die die Umfragen durchführen)
-Endbenutzer (Personen, die die Analyseergebnisse verwenden)
-Externe Partner (z. B. Datenlieferanten, Softwareanbieter)
-Regulierungsbehörden (falls das Projekt Datenschutz- oder Compliance-Anforderungen unterliegt)
+* Teammitglieder (Entwickler, Datenanalysten)
+* Projektleiter
+* Kunden (Unternehmen, Organisationen, die die Umfragen durchführen)
+* Endbenutzer (Personen, die die Analyseergebnisse verwenden)
+* Externe Partner (z. B. Datenlieferanten, Softwareanbieter)
+* Regulierungsbehörden (falls das Projekt Datenschutz- oder Compliance-Anforderungen unterliegt)
 
 2. Interessen und Erwartungen:
 Teammitglieder: Effiziente Datenverarbeitung, klare Aufgabenverteilung, berufliche Entwicklungsmöglichkeiten
