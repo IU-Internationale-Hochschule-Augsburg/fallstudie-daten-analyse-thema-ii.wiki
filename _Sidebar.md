@@ -5,5 +5,6 @@
 
 **Sprints, Reviews & Retrospective**
 * [Sprint 1](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/wiki/Sprint-1)
+* [Sprint 3](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/wiki/Sprint-3)
 
 **Quellen**
