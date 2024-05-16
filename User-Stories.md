@@ -11,7 +11,7 @@ Als Student möchte ich die Ergebnisse einer Umfrage zur Zufriedenheit und den B
 
 **3. Visualisierung:**
 
-* _Erstellung von Diagrammen (z.B. Balkendiagramme, Liniendiagramme), die die Zufriedenheit der Studenten in verschiedenen Bereichen (z.B. Lehrqualität, Campusinfrastruktur, Unterstützung durch die Verwaltung) darstellen.
+* _Erstellung von Diagrammen (z.B. Balkendiagramme, Liniendiagramme), die die Zufriedenheit der Studenten in verschiedenen Bereichen (z.B. Lehrqualität, Campusinfrastruktur, Unterstützung durch die Verwaltung) darstellen._
 
 **4. Zugänglichkeit:**
 
