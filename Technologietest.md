@@ -1,0 +1,17 @@
+**Bericht über den Technologietest für Umfrageanalyse**
+
+Im Rahmen unseres Projekts zur Umfrageanalyse wurden verschiedene Technologien getestet, um die besten Werkzeuge für unsere Anforderungen zu identifizieren.
+
+**1. Auswahl und Test von Visual Basic Studio**
+
+_Zunächst wurde Visual Basic Studio als Entwicklungsumgebung gewählt, da es zahlreiche Erweiterungen unterstützt. Ziel war es, die Visualisierung der Umfrageergebnisse mithilfe der "R"-Erweiterungen zu realisieren. Leider funktionierten die Erweiterungen für "R" nicht wie geplant, was zu Kompatibilitätsproblemen führte und die Erstellung der notwendigen Diagramme und Visualisierungen verhinderte._
+
+**2. Direktes Testen von "R"**
+
+_Aufgrund der Schwierigkeiten mit Visual Basic Studio wurde "R" direkt heruntergeladen und getestet. Diese Entscheidung erwies sich als vorteilhaft. "R" ist speziell für statistische Analysen und Datenvisualisierungen konzipiert und erwies sich als wesentlich einfacher in der Handhabung._
+
+_Die Tests mit "R" verliefen erfolgreich und erste Diagramme und Visualisierungen konnten ohne größere Probleme erstellt werden. Die Einfachheit und Effizienz von "R" überzeugten, dass es das geeignete Werkzeug für die Umfrageanalyse ist._
+
+**Fazit**
+
+_Der direkte Einsatz von "R" hat sich als die bessere Lösung herausgestellt. Es wird empfohlen, die Umfrageanalyse mit "R" fortzuführen, da es die Anforderungen an Datenverarbeitung und Visualisierung optimal erfüllt._
