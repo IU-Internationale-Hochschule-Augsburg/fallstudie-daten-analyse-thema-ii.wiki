@@ -19,4 +19,4 @@ Als Student möchte ich die Ergebnisse einer Umfrage zur Zufriedenheit und den B
 
 
 **Quellen:**
-* _https://t2informatik.de/wissen-kompakt/user-story/
+* _https://t2informatik.de/wissen-kompakt/user-story/_
