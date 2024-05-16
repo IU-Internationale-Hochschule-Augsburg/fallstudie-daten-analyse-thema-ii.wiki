@@ -14,4 +14,4 @@ _Die Tests mit "R" verliefen erfolgreich und erste Diagramme und Visualisierunge
 
 **Fazit**
 
-_Der direkte Einsatz von "R" hat sich als die bessere Lösung herausgestellt. Es wird empfohlen, die Umfrageanalyse mit "R" fortzuführen, da es die Anforderungen an Datenverarbeitung und Visualisierung optimal erfüllt._
+_Der direkte Einsatz von "R" hat sich als die bessere Lösung herausgestellt. Daher haben wir uns dazu entschieden, die Umfrageanalyse mit "R" fortzuführen, da es die Anforderungen an Datenverarbeitung und Visualisierung optimal erfüllt._
