@@ -1,4 +1,4 @@
-Als Student möchte ich die Ergebnisse einer Umfrage zur Zufriedenheit und den Bedürfnissen der Studenten analysiert und visualisiert sehen, damit ich ein besseres Verständnis davon bekomme, wie ich und meine Kommilitonen unser Studium und Campusleben verbessern können._
+Als Student möchte ich die Ergebnisse einer Umfrage zur Zufriedenheit und den Bedürfnissen der Studenten analysiert und visualisiert sehen, damit ich ein besseres Verständnis davon bekomme, wie ich und meine Kommilitonen unser Studium und Campusleben verbessern können.
 
 
 **1. Datenimport und -verarbeitung:**
@@ -15,7 +15,7 @@ Als Student möchte ich die Ergebnisse einer Umfrage zur Zufriedenheit und den B
 
 **4. Zugänglichkeit:**
 
-* _Sicherstellung, dass die Ergebnisse und Visualisierungen leicht zugänglich und verständlich sind.
+* _Sicherstellung, dass die Ergebnisse und Visualisierungen leicht zugänglich und verständlich sind._
 
 
 **Quellen:**
