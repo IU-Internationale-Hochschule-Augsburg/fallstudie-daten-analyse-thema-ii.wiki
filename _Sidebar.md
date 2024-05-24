@@ -11,3 +11,4 @@
 * [Sprint 4](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/wiki/Sprint-4)
 
 **Quellen**
+* [Formeln](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/wiki/Formeln)
