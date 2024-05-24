@@ -12,3 +12,4 @@
 
 **Quellen**
 * [Formeln](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/wiki/Formeln)
+* [RStudio](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/wiki/_new)
