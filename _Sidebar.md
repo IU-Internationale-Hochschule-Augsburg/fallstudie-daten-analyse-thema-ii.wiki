@@ -13,4 +13,4 @@
 **Quellen**
 * [Formeln](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/wiki/Formeln)
 * [RStudio](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/wiki/RStudio)
-* [StoryBoard]()
+* [StoryBoard](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/wiki/StoryBoard)
