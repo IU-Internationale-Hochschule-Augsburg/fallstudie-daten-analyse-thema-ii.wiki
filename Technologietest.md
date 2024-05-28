@@ -10,7 +10,7 @@ _Zunächst wurde Visual Basic Studio als Entwicklungsumgebung gewählt, da es za
 
 _Aufgrund der Schwierigkeiten mit Visual Basic Studio wurde "RStudio" direkt heruntergeladen und getestet. Diese Entscheidung erwies sich als vorteilhaft. "RStudio" ist speziell für statistische Analysen und Datenvisualisierungen konzipiert und erwies sich als wesentlich einfacher in der Handhabung._
 
-_Die Tests mit "RStudio" verliefen erfolgreich und erste Diagramme und Visualisierungen konnten ohne größere Probleme erstellt werden. Die Einfachheit und Effizienz von "R" überzeugten, dass es das geeignete Werkzeug für die Umfrageanalyse ist._
+_Die Tests mit "RStudio" verliefen erfolgreich und erste Diagramme und Visualisierungen konnten ohne größere Probleme erstellt werden. Die Einfachheit und Effizienz von "RStudio" überzeugten, dass es das geeignete Werkzeug für die Umfrageanalyse ist._
 
 **Fazit**
 
