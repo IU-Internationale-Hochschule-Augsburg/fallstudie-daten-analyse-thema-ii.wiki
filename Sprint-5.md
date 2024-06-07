@@ -1,1 +1,1 @@
-https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/issues/59
+[Datenbank von Team 1 integrieren](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/issues/59)
