@@ -10,6 +10,7 @@
 * [Sprint 2](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/wiki/Sprint-2)
 * [Sprint 3](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/wiki/Sprint-3)
 * [Sprint 4](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/wiki/Sprint-4)
+* [Sprint 5](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/wiki/Sprint-5)
 
 **Quellen**
 * [Formeln](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/wiki/Formeln)
