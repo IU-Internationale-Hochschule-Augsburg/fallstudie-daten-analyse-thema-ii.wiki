@@ -5,6 +5,7 @@
 * [Technologietest](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/wiki/Technologietest)
 * [StoryBoard](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/wiki/StoryBoard)
 * [Grenzen](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/wiki/Grenzen)
+*[Definition of Done](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/wiki/Definition-of-done)
 
 **Sprints, Reviews & Retrospective**
 * [Sprint 1](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/wiki/Sprint-1)
