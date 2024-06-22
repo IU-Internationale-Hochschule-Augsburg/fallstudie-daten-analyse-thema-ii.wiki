@@ -14,7 +14,7 @@ Vom 21.06- 28.06
 * [Show Question](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/issues/69)
 * [HTML öffnen](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/issues/68)
 
-Abdullahs Part
+Offene Tickets Abdullah die fertig gemacht werden dann werden die Oberen begonnen. Sonst sind so viele nur halb gemacht
 * [Algorithmus erstellen](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/issues/63)
 * [MVP klar definieren](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/issues/57)
 * [Integration zu Umfrage Plattform](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/issues/65)
