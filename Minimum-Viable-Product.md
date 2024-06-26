@@ -9,10 +9,10 @@ Unser Ziel ist es, schnell eine funktionstüchtige Grundversion unseres Projekts
 3. Beschreibung unseres MVP
 Unser MVP fokussiert sich auf die Analyse und Visualisierung der Ergebnisse von Online-Umfragen. Der Benutzer soll mit unserem MVP im Stande sein, die Umfrage aus der Datenbank zu integrieren, verschiedene Diagrammtypen zur Umfrage zu erhalten und diese auch im Webbrowser sehen können. Hier sind weitere wichtige Funktionen unseres MVP:
 
-* Berechnung von Mittelwerten: Kernstatistiken wie Mittelwerte werden berechnet, um einen schnellen Überblick über die Daten zu ermöglichen.
-* Interaktive Buttons für den Benutzer.
-* Tabellendarstellung in HTML: Ergebnisse können auch in Tabellenform angezeigt werden, um eine klare und strukturierte Ansicht der Daten zu bieten.
-* Algorithmus zur Fragevergleichung: Vor der Erstellung einer Heatmap aus den Antworten zweier unterschiedlicher Fragen wird überprüft, ob die Question_IDs identisch sind. Bei Gleichheit wird der Prozess abgebrochen und ein Fehler gemeldet. Andernfalls wird die Heatmap erstellt und angezeigt.
+   * Berechnung von Mittelwerten: Kernstatistiken wie Mittelwerte werden berechnet, um einen schnellen Überblick über die Daten zu ermöglichen.
+   * Interaktive Buttons für den Benutzer.
+   * Tabellendarstellung in HTML: Ergebnisse können auch in Tabellenform angezeigt werden, um eine klare und strukturierte Ansicht der Daten zu bieten.
+   * Algorithmus zur Fragevergleichung: Vor der Erstellung einer Heatmap aus den Antworten zweier unterschiedlicher Fragen wird überprüft, ob die Question_IDs identisch sind. Bei Gleichheit wird der Prozess abgebrochen und ein Fehler gemeldet. Andernfalls wird die Heatmap erstellt und angezeigt.
 
 4. Technologie
 Für die Analyse der Umfragedaten verwenden wir R, eine leistungsfähige Programmiersprache für statistische Berechnungen und Grafiken. Unsere spezifischen Analysen und Berechnungen, wie die Ermittlung von Mittelwerten oder die Erstellung von Heatmaps, werden durch R-Skripte durchgeführt. Diese Skripte sind so gestaltet, dass sie robuste und präzise statistische Analysen ermöglichen.
