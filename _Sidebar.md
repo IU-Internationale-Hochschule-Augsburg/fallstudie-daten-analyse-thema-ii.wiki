@@ -1,5 +1,5 @@
 **Wiki**
-* [Wie funktioniert unser Projekt](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/wiki/_new)
+* [Wie funktioniert unser Projekt](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/wiki/Wie-funktioniert-unser-Projekt%3F)
 * [Berechnung](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/wiki/Quellen-zur-Berechnungen)
 * [Stakeholder-Analyse](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/wiki/Stakeholder%E2%80%90Analyse)
 * [User Stories](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/wiki/User-Stories)
