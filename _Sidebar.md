@@ -8,6 +8,7 @@
 * [Grenzen](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/wiki/Grenzen)
 * [Definition of Done](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/wiki/Definition-of-done)
 * [Minimum Viable Product](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/wiki/Minimum-Viable-Product)
+* [Entwickler-Doku](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/wiki/Entwickler-Doku)
 
 **Sprints, Reviews & Retrospective**
 * [Sprint 1](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/wiki/Sprint-1)
