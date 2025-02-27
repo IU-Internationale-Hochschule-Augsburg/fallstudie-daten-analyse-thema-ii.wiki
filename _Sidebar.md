@@ -10,7 +10,7 @@
 * [Minimum Viable Product](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/wiki/Minimum-Viable-Product)
 * [Entwickler-Doku](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/wiki/Entwickler-Doku)
 * [Benutzerdokumentation](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/wiki/Benutzerdokumentation)
-* [Testing] (https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/wiki/Testing)
+* [Testing](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/wiki/Testing)
 
 **Sprints, Reviews & Retrospective**
 * [Milestone 1](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-daten-analyse-thema-ii/wiki/Milestone-1)
